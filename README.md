@@ -176,6 +176,12 @@ results/       runs.json, runs_with_r.json (every candidate with its scores), ru
 * The units check knows GM but not other constants a dataset might fix (like L in dataset B). A better check would
   infer each fitted constant's units from where it appears.
 
+## Contributing
+
+Contributions are welcome, including first ones. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup (no Julia
+needed for most work) and look for issues labelled **good first issue**. Please follow the
+[Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Licence
 
 MIT.
